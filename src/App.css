@@ -1,0 +1,39 @@
+body { margin: 0; font-family: Arial; }
+
+.header {
+  background: pink;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.hero {
+  background: lightpink;
+  padding: 50px;
+  text-align: center;
+}
+
+.grid {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  width: 200px;
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+.flower-img {
+  width: 100%;
+  height: 150px;        /* fixed height */
+  object-fit: cover;    /* crop properly */
+  border-radius: 10px;
+}
+.footer {
+  background: pink;
+  text-align: center;
+  padding: 10px;
+}
